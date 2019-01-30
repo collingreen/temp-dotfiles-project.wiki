@@ -8,6 +8,8 @@ As a highly technical computer user (likely of multiple operating systems), I ha
 > Don't put any lines in your vimrc that you don't understand.
 - Doug Black
 
+[My Dotfiles as a simple, underpowered example](https://github.com/collingreen/dotfiles)
+
 
 ## Pain Points This Could/Should Solve
 
@@ -60,7 +62,6 @@ As a highly technical computer user (likely of multiple operating systems), I ha
 - dotfiles.studio
 - myenvironment.io
 - agoodrc.com
-- 
 
 ## Rough Project Layout
 
